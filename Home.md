@@ -1,1 +1,1 @@
-Welcome to the hehehe's Reading wiki!
+Welcome to the hehehe's Reading List!
