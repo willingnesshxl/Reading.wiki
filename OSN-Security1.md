@@ -1,0 +1,2 @@
+# {Zheng18} Haizhong Zheng, Minhui Xue, Hao Lu, Shuang Hao, Haojin Zhu, Xiaohui Liang, Keith Ross. Smoke Screener or Straight Shooter: Detecting Elite Sybil Attacks in User-Review Social Networks. Proc. of NDSS, 2018.
+`This paper lalala`
